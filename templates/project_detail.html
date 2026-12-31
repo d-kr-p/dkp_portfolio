@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.name }} | {{ personal.name }}{% endblock %}
+
+{% block content %}
+<section class="section page-hero detail-hero">
+  <div class="container">
+    <a href="{{ url_for('projects') }}" class="back-link reveal">
+      <i class="fa-solid fa-arrow-left"></i> Back to Projects
+    </a>
+    <span class="detail-category reveal">{{ project.category }}</span>
+    <h1 class="section-title reveal">{{ project.name }}</h1>
+    <p class="section-lead reveal">{{ project.short_description }}</p>
+    <div class="detail-actions reveal">
+      {% if project.github %}
+      <a href="{{ project.github }}" class="btn btn-primary" target="_blank" rel="noopener">
+        <i class="fa-brands fa-github"></i> GitHub Repository
+      </a>
+      {% endif %}
+      {% if project.live_demo %}
+      <a href="{{ project.live_demo }}" class="btn btn-outline" target="_blank" rel="noopener">
+        <i class="fa-solid fa-external-link"></i> Live Demo
+      </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container detail-layout">
+    <!-- Main column -->
+    <div class="detail-main">
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-circle-info"></i> Overview</h2>
+        <p>{{ project.overview }}</p>
+      </article>
+
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-triangle-exclamation"></i> Problem Statement</h2>
+        <p>{{ project.problem_statement }}</p>
+      </article>
+
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-bullseye"></i> Objectives</h2>
+        <ul class="detail-list">
+          {% for item in project.objectives %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-star"></i> Features</h2>
+        <ul class="detail-list">
+          {% for item in project.features %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-diagram-project"></i> Project Workflow</h2>
+        <ol class="workflow-list">
+          {% for step in project.workflow %}
+          <li>
+            <span class="step-num">{{ loop.index }}</span>
+            <span>{{ step }}</span>
+          </li>
+          {% endfor %}
+        </ol>
+      </article>
+
+      {% if project.screenshots %}
+      <article class="detail-block reveal">
+        <h2><i class="fa-solid fa-images"></i> Screenshots</h2>
+        <div class="screenshot-grid">
+          {% for shot in project.screenshots %}
+          <figure class="screenshot-item">
+            <img
+              src="{{ url_for('static', filename='images/' + shot) }}"
+              alt="{{ project.name }} screenshot {{ loop.index }}"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='/static/images/projects/placeholder.svg';"
+          />
+          </figure>
+          {% endfor %}
+        </div>
+      </article>
+      {% endif %}
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="detail-sidebar reveal">
+      <div class="sidebar-card">
+        <h3>Technologies Used</h3>
+        <div class="card-tags">
+          {% for tech in project.technologies %}
+          <span class="tag">{{ tech }}</span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <h3>Category</h3>
+        <p class="sidebar-text">{{ project.category }}</p>
+      </div>
+
+      <div class="sidebar-card">
+        <h3>Links</h3>
+        <div class="sidebar-links">
+          {% if project.github %}
+          <a href="{{ project.github }}" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          {% endif %}
+          {% if project.live_demo %}
+          <a href="{{ project.live_demo }}" target="_blank" rel="noopener">
+            <i class="fa-solid fa-globe"></i> Live Demo
+          </a>
+          {% else %}
+          <span class="muted"><i class="fa-solid fa-globe"></i> Demo not available</span>
+          {% endif %}
+        </div>
+      </div>
+
+      <a href="{{ url_for('projects') }}" class="btn btn-outline btn-block">
+        <i class="fa-solid fa-arrow-left"></i> Back to Projects
+      </a>
+    </aside>
+  </div>
+</section>
+{% endblock %}

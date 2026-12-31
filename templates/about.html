@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}About | {{ personal.name }}{% endblock %}
+
+{% block content %}
+<section class="section page-hero">
+  <div class="container">
+    <p class="section-eyebrow reveal">Get to know me</p>
+    <h1 class="section-title reveal">About Me</h1>
+    <p class="section-lead reveal">{{ personal.intro }}</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container about-grid">
+    <!-- Intro + Interests -->
+    <div class="about-panel reveal">
+      <h2><i class="fa-solid fa-user"></i> Introduction</h2>
+      <p>
+        I am a passionate technologist who loves turning ideas into working products.
+        My journey spans data analysis, machine learning models, interactive dashboards,
+        and full-stack web applications. I enjoy solving real problems with clean code
+        and thoughtful design.
+      </p>
+      <p>
+        Whether it is exploring a dataset, training a model, or crafting a responsive UI,
+        I focus on clarity, usefulness, and continuous learning.
+      </p>
+    </div>
+
+    <div class="about-panel reveal reveal-delay">
+      <h2><i class="fa-solid fa-lightbulb"></i> Technical Interests</h2>
+      <ul class="interest-list">
+        {% for item in interests %}
+        <li><i class="fa-solid fa-check"></i> {{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section class="section section-tight">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-title">Technologies &amp; Tools</h2>
+      <p class="section-lead">The stack I use day to day across data, AI, and web work.</p>
+    </div>
+    <div class="tools-cloud reveal">
+      {% for tool in tools %}
+      <span class="tool-chip">{{ tool }}</span>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-lead">A snapshot of my proficiency across core domains.</p>
+    </div>
+    <div class="skills-grid">
+      {% for skill in skills %}
+      <div class="skill-item reveal" data-level="{{ skill.level }}">
+        <div class="skill-top">
+          <span class="skill-name">{{ skill.name }}</span>
+          <span class="skill-pct">{{ skill.level }}%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" style="--level: {{ skill.level }}%;"></div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

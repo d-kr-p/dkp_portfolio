@@ -1,0 +1,261 @@
+[
+  {
+    "id": "AI-GymCoach",
+    "name": "AI-GymCoach - AI-Powered Personal Fitness Trainer",
+    "short_description": "AI-powered fitness monitoring system using computer vision and pose estimation for exercise recognition, repetition counting, and posture correction.",
+    "category": "Artificial Intelligence & Computer Vision",
+    "technologies": [
+      "Python",
+      "Computer Vision",
+      "Machine Learning",
+      "OpenCV",
+      "MediaPipe",
+      "NumPy",
+      "Streamlit",
+      "SQLite",
+      "Groq API"
+    ],
+    "thumbnail": "projects/ai-gymcoach.png",
+    "github": "https://github.com/d-kr-p/AI-GymCoach",
+    "live_demo": "https://ai-gymcoach-landing-page.netlify.app/",
+    "overview": "An AI-powered personal fitness trainer that uses real-time computer vision and human pose estimation to monitor workout movements, count exercise repetitions, analyze body posture, and provide instant fitness feedback through an interactive web application.",
+    "problem_statement": "Many people perform gym exercises without proper guidance, resulting in incorrect posture, ineffective workouts, and potential injuries. Hiring a personal trainer can also be expensive or inconvenient. AI-GymCoach addresses these challenges by providing an affordable virtual fitness assistant that monitors exercise movements through a webcam and delivers real-time feedback.",
+    "objectives": [
+      "Develop an AI-powered virtual fitness trainer using computer vision",
+      "Detect human body landmarks and track exercise movements in real time",
+      "Implement automatic repetition counting for different exercises",
+      "Analyze joint angles to evaluate exercise posture and movement",
+      "Provide real-time feedback and guidance for improving exercise form",
+      "Track workout performance and maintain exercise history",
+      "Create an interactive dashboard for monitoring fitness progress"
+    ],
+    "features": [
+      "Real-time human pose detection using MediaPipe",
+      "Live webcam-based exercise monitoring",
+      "Automatic repetition counting for supported exercises",
+      "Joint-angle calculation and movement analysis",
+      "Exercise posture detection and correction feedback",
+      "Support for squats, push-ups, bicep curls, lunges, and shoulder presses",
+      "Real-time workout statistics and performance tracking",
+      "Voice-based workout feedback and instructions",
+      "AI-powered conversational fitness assistant using Groq API",
+      "Workout history and progress tracking using SQLite",
+      "Interactive Streamlit fitness dashboard"
+    ],
+    "screenshots": [
+      "projects/ai-gymcoach.png",
+      "projects/ai-gymcoach-2.png"
+    ],
+    "workflow": [
+      "Capture live video from the user's webcam using OpenCV",
+      "Process video frames and detect human body landmarks using MediaPipe",
+      "Extract body coordinates and calculate joint angles using NumPy",
+      "Analyze body movements and identify exercise positions",
+      "Apply exercise-specific algorithms to count repetitions automatically",
+      "Evaluate exercise posture and generate real-time feedback",
+      "Display exercise statistics and workout information through Streamlit",
+      "Store workout sessions and performance records in SQLite",
+      "Integrate Groq API to provide AI-powered fitness guidance",
+      "Visualize workout history and fitness progress through the dashboard"
+    ]
+  },
+  {
+    "id": "ClickClass",
+    "name": "ClickClass - Smart Classroom & Attendance Management System",
+    "short_description": "Smart classroom management system with subject-wise student management and voice-enabled attendance tracking using AI-powered features.",
+    "category": "Full Stack Development & Artificial Intelligence",
+    "technologies": [
+      "Python",
+      "Streamlit",
+      "Supabase",
+      "SQL",
+      "Computer Vision",
+      "Voice Recognition",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "thumbnail": "projects/clickclass.png",
+    "github": "https://github.com/d-kr-p/clickclass-main",
+    "live_demo": "https://clickclass-landing-page.vercel.app/",
+    "overview": "ClickClass is a smart classroom management application designed to simplify student management, subject organization, and attendance tracking. It includes subject-wise student management and a voice-enabled attendance interface, helping make classroom attendance more convenient and efficient.",
+    "problem_statement": "Traditional classroom attendance systems often require teachers to manually mark attendance, which consumes valuable classroom time and creates possibilities for human errors. Managing students and attendance across multiple subjects can also become difficult. ClickClass aims to simplify classroom administration through digital student management, subject-wise organization, and voice-enabled attendance functionality.",
+    "objectives": [
+      "Develop a centralized classroom management application",
+      "Simplify student information management",
+      "Implement subject-wise student organization",
+      "Provide voice-enabled attendance functionality",
+      "Integrate Supabase for database management",
+      "Improve the efficiency of classroom attendance management",
+      "Create an interactive and user-friendly application interface"
+    ],
+    "features": [
+      "Student management and information organization",
+      "Subject-wise student management",
+      "Voice-enabled attendance interface",
+      "Supabase database integration",
+      "Subject-specific student attendance workflow",
+      "Interactive classroom management dashboard",
+      "Organized student and subject records",
+      "User-friendly application interface"
+    ],
+    "screenshots": [
+      "projects/clickclass.png",
+      "projects/clickclass-2.png"
+    ],
+    "workflow": [
+      "Launch the ClickClass application",
+      "Access the classroom management interface",
+      "Manage student information and records",
+      "Create and organize academic subjects",
+      "Associate students with their respective subjects",
+      "Select a subject for attendance management",
+      "Use the voice attendance interface to process attendance",
+      "Retrieve subject-specific student information from Supabase",
+      "Manage and review classroom attendance records"
+    ]
+  },
+  {
+    "id": "Neural-Style-Transfer",
+    "name": "Neural Style Transfer - AI-Based Image Stylization",
+    "short_description": "Deep learning-based image transformation system that applies artistic styles to photographs using convolutional neural networks (CNNs) and PyTorch.",
+    "category": "Deep Learning & Computer Vision",
+    "technologies": [
+      "Python",
+      "Deep Learning",
+      "PyTorch",
+      "Convolutional Neural Networks (CNN)",
+      "VGG19",
+      "OpenCV",
+      "NumPy",
+      "Pillow",
+      "Streamlit"
+    ],
+    "thumbnail": "projects/neural-style-transfer.png",
+    "github": "https://github.com/d-kr-p/Neural-Style-Transfer",
+    "live_demo": "https://neural-style-transfer-ai.onrender.com/",
+    "overview": "Neural Style Transfer is a deep learning application that combines the content of one image with the artistic style of another image. It uses a pretrained convolutional neural network, such as VGG19, to extract content and style features and generate a new stylized image that preserves the original image structure while adopting the visual characteristics of the reference artwork.",
+    "problem_statement": "Traditional photo editing requires manual effort and artistic skills to recreate painting styles in photographs. Applying artistic effects while preserving the original image content can be challenging. Neural Style Transfer addresses this problem by using deep learning to automatically combine the content of a photograph with the artistic patterns, textures, and colors of a reference image.",
+    "objectives": [
+      "Implement neural style transfer using deep learning",
+      "Extract content and artistic style features using a pretrained VGG19 network",
+      "Preserve the structural information of the original content image",
+      "Transfer textures, colors, and artistic patterns from a style image",
+      "Optimize generated images using content loss and style loss",
+      "Generate high-quality stylized images automatically",
+      "Provide an interactive interface for uploading and transforming images"
+    ],
+    "features": [
+      "Upload content and style reference images",
+      "Pretrained VGG19-based feature extraction",
+      "CNN-based content and style representation",
+      "Gram matrix-based style representation",
+      "Content loss calculation",
+      "Style loss calculation",
+      "Total variation loss for image smoothness (optional)",
+      "Image optimization using gradient descent",
+      "Generate artistic images with transferred styles",
+      "Compare original and stylized images",
+      "Download generated stylized images"
+    ],
+    "screenshots": [
+      "projects/neural-style-transfer.png",
+      "projects/neural-style-transfer-2.png"
+    ],
+    "workflow": [
+      "Upload the original content image and reference style image",
+      "Preprocess both images by resizing and normalizing them",
+      "Load a pretrained VGG19 convolutional neural network",
+      "Extract content features from selected convolutional layers",
+      "Extract style features from multiple convolutional layers",
+      "Calculate Gram matrices to represent artistic style information",
+      "Calculate content loss and style loss",
+      "Combine losses using weighted optimization",
+      "Update the generated image using gradient descent",
+      "Generate the final stylized image",
+      "Display and save the generated artistic output"
+    ]
+  },
+  {
+    "id": "E-Commerce-Customer-Behavior-Analysis",
+    "name": "E-Commerce Customer Behavior Analysis",
+    "short_description": "Analyze e-commerce orders, customer preferences, purchasing patterns, product categories, and sales performance using Python, SQL, and Power BI.",
+    "category": "Data Analytics",
+    "technologies": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Power BI",
+        "Matplotlib",
+        "Seaborn"
+    ],
+    "thumbnail": "projects/customer-behaviour.png",
+    "github": "https://github.com/d-kr-p/E-Commerce-Customer-Behavior-Analysis",
+    "live_demo": "",
+    "overview": "An end-to-end data analytics project that explores customer demographics, order trends, product preferences, discounts, payment methods, and regional sales using an e-commerce transaction dataset.",
+    "problem_statement": "Understand customer purchasing behavior and identify patterns that can help improve product decisions, marketing strategies, and sales performance.",
+    "objectives": [
+        "Analyze sales and order trends over time",
+        "Identify top-performing product categories and products",
+        "Compare customer behavior by age group, gender, region, and device",
+        "Evaluate discounts, payment methods, and order status",
+        "Build an interactive Power BI dashboard"
+    ],
+    "features": [
+        "Customer demographics analysis",
+        "Sales and revenue analysis",
+        "Product category performance",
+        "Regional and device-wise order analysis",
+        "Payment method and order status analysis",
+        "Interactive Power BI dashboard"
+    ],
+    "screenshots": [
+      "projects/customer-behaviour.png",
+      "projects/customer-behaviour-2.png"
+    ],
+    "workflow": [
+        "Collect and inspect the e-commerce dataset",
+        "Clean missing values and validate data types using Pandas",
+        "Perform exploratory data analysis",
+        "Write SQL queries to answer business questions",
+        "Create charts and visualizations",
+        "Build an interactive Power BI dashboard"
+    ]
+  },
+  {
+    "id": "student-performance-analysis",
+    "name": "Student Performance Analysis",
+    "short_description": "Exploratory data analysis of student scores with visualizations and performance insights.",
+    "category": "Data Analytics",
+    "technologies": ["Python", "Pandas", "Matplotlib", "Seaborn", "Jupyter"],
+    "thumbnail": "projects/student-performance.jpg",
+    "github": "https://github.com/d-kr-p/Student-Performance-Analysis",
+    "live_demo": "",
+    "overview": "An end-to-end data analytics project that explores factors influencing student academic performance using statistical analysis and clear visual storytelling.",
+    "problem_statement": "Educators need evidence-based insights into how study habits, parental background, and test preparation affect student outcomes — not just raw score tables.",
+    "objectives": [
+      "Explore correlations between demographic factors and scores",
+      "Visualize score distributions across subjects",
+      "Identify at-risk student groups",
+      "Recommend actionable interventions for educators"
+    ],
+    "features": [
+      "EDA notebooks with clean, reproducible analysis",
+      "Subject-wise score distribution charts",
+      "Correlation heatmaps and pairwise comparisons",
+      "Gender and parental education impact analysis",
+      "Summary insights and recommendations report"
+    ],
+    "screenshots": [
+      "projects/student-performance.jpg",
+      "projects/student-performance-2.jpg"
+    ],
+    "workflow": [
+      "Load and inspect the student scores dataset",
+      "Handle missing values and prepare features",
+      "Perform exploratory analysis with Pandas",
+      "Create visualizations with Matplotlib and Seaborn",
+      "Document findings and recommendations"
+    ]
+  }
+]

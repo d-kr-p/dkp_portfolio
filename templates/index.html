@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}{{ personal.name }} | Home{% endblock %}
+
+{% block content %}
+<!-- ========== Hero ========== -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">Welcome to my portfolio</p>
+      <h1 class="hero-name">{{ personal.name }}</h1>
+      <p class="hero-title">{{ personal.title }}</p>
+      <h2 class="hero-heading">{{ personal.tagline }}</h2>
+      <p class="hero-desc">{{ personal.intro }}</p>
+      <div class="hero-actions">
+        <a href="{{ url_for('projects') }}" class="btn btn-primary">
+          <i class="fa-solid fa-folder-open"></i> Explore Projects
+        </a>
+        <a href="{{ url_for('contact') }}" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-tech">
+        <span>Python</span>
+        <span>AI / ML</span>
+        <span>MySQL</span>
+        <span>Analytics</span>
+        <span>Power BI</span>
+        <span>Web</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal reveal-delay">
+      <div class="hero-frame">
+        <img
+          src="{{ url_for('static', filename='images/profile.png') }}"
+          alt="{{ personal.name }}"
+          class="hero-photo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="hero-photo-fallback" style="display:none;">
+          <i class="fa-solid fa-user-astronaut"></i>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <a href="#featured" aria-label="Scroll to featured projects">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </div>
+</section>
+
+<!-- ========== Featured Projects ========== -->
+<section class="section" id="featured">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Selected work</p>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-lead">A quick look at some of my recent work. Explore the full collection below.</p>
+    </div>
+
+    <div class="projects-grid">
+      {% for project in featured_projects %}
+      <article class="project-card reveal" data-category="{{ project.category }}">
+        <a href="{{ url_for('project_detail', project_id=project.id) }}" class="card-link">
+          <div class="card-thumb">
+            <img
+              src="{{ url_for('static', filename='images/' + project.thumbnail) }}"
+              alt="{{ project.name }}"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='/static/images/projects/placeholder.svg';"
+          />
+            <span class="card-category">{{ project.category }}</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">{{ project.name }}</h3>
+            <p class="card-desc">{{ project.short_description }}</p>
+            <div class="card-tags">
+              {% for tech in project.technologies[:4] %}
+              <span class="tag">{{ tech }}</span>
+              {% endfor %}
+            </div>
+          </div>
+        </a>
+        <div class="card-actions">
+          <a href="{{ url_for('project_detail', project_id=project.id) }}" class="btn btn-sm btn-primary">
+            <i class="fa-solid fa-eye"></i> View Project
+          </a>
+          {% if project.github %}
+          <a href="{{ project.github }}" class="btn btn-sm btn-ghost" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="text-center reveal" style="margin-top: 2.5rem;">
+      <a href="{{ url_for('projects') }}" class="btn btn-outline">
+        View All Projects <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+{% endblock %}
