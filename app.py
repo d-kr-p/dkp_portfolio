@@ -19,7 +19,7 @@ PERSONAL_INFO = {
     "title": "AI Engineer | Data Scientist | Data Analyst",
     "email": "dhrupandit23@gmail.com",
     "github": "https://github.com/d-kr-p",
-    "linkedin": "https://linkedin.com/in/d-kr-p",
+    "linkedin": "https://linkedin.com/in/d-kr-p05",
     "tagline": "My Projects, My Journey",
     "intro": (
         "I build practical solutions across Python, Machine Learning, "
